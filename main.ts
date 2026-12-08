@@ -5,9 +5,9 @@ import { dirname } from "node:path";
 // Budget: 800 characters and 120 words, plain text, no links.
 const PITCH = [
   "Name: Nine Leashes",
-  "Hook: You walk nine cats down one city block, and the only thing all nine agree on is that you are wrong.",
-  "Core loop: The door opens and nine cats fan toward nine things, so you plant a foot: every step toward one shortens its slack and drags the other eight back an inch, and the next half minute is choosing which cat can afford the loss before one slips the rope and bolts with your keys.",
-  "Why replay: Each morning the block rebuilds from three districts and each cat's want is drawn unseen from three possibilities, shown only in its tail flicks, so the leash order that won yesterday walks you into today's mistake.",
+  "Hook: You walk nine cats to the corner shop before it closes, and all nine agree only that you are wrong.",
+  "Core loop: The door opens and nine cats fan toward nine things, so you plant a foot: every step toward one shortens its rope and drags the other eight back an inch, and the next thirty seconds are choosing which cat can afford the loss before one slips and bolts with your keys.",
+  "Why replay: Each morning the block rebuilds from three districts and each cat's want is drawn unseen from three possibilities, shown only in its tail flicks, so the order that got you to the shop yesterday is today's detour.",
 ].join("\n");
 
 // The bounty's stated caps, kept next to the check that enforces them.
