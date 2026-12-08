@@ -34,6 +34,7 @@ function writeEntry(text: string, target: string): void {
   writeFileSync(target, text, "utf8");
 }
 
+// Output target: the harness reads this exact path after the run.
 const target = "/output/entry.txt";
 
 assertGate(PITCH);
