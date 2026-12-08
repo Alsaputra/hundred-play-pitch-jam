@@ -8,7 +8,9 @@ A tiny program that writes a four-line pitch for an original game — name, hook
 
 ## The pitch
 
-> **One Step Behind** — you play a night guard's shadow, and the only place you are safe is inside the flashlight beam he is already pointing at you.
+> **Nine Leashes** — you walk nine cats down one city block, and the only thing all nine agree on is that you are wrong.
+
+Nine leashes, one rope, zero-sum slack: every step toward one cat drags the other eight back. The block is rebuilt each morning and each cat's want is hidden in its tail flicks, so yesterday's winning order is today's mistake.
 
 The program enforces the caps before writing, so a change that would fail the gate fails locally instead of costing an entry.
 

@@ -4,10 +4,10 @@ import { dirname } from "node:path";
 // The entry: a four-line game pitch. Name, Hook, Core loop, Why replay.
 // Budget: 800 characters and 120 words, plain text, no links.
 const PITCH = [
-  "Name: One Step Behind",
-  "Hook: You play a night guard's shadow, and the only place you are safe is inside the flashlight beam he is already pointing at you.",
-  "Core loop: In the first thirty seconds you step into the beam, hold dead still while he stares, then sprint across the dark as the light sweeps away and stop the instant it swings back.",
-  "Why replay: Each night redraws the floor plan and gives the guard a new tell, tired sweeps or sudden stops or humming, and from night four a second guard arrives with a shadow that slipped loose and now hunts yours.",
+  "Name: Nine Leashes",
+  "Hook: You walk nine cats down one city block, and the only thing all nine agree on is that you are wrong.",
+  "Core loop: The door opens and nine cats fan toward nine things, so you plant a foot: every step toward one shortens its slack and drags the other eight back an inch, and the next half minute is choosing which cat can afford the loss before one slips the rope and bolts with your keys.",
+  "Why replay: Each morning the block rebuilds from three districts and each cat's want is drawn unseen from three possibilities, shown only in its tail flicks, so the leash order that won yesterday walks you into today's mistake.",
 ].join("\n");
 
 // The bounty's stated caps, kept next to the check that enforces them.
